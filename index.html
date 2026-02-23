@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mengie Robotics Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Futuristic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #0a0f1c;
+            color: #00f7ff;
+        }
+
+        /* ===== NAVIGATION ===== */
+        nav {
+            background: #111827;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #00f7ff;
+        }
+
+        nav a {
+            color: #00f7ff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow: 0 0 10px #00f7ff;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            border: 3px solid #00f7ff;
+            object-fit: cover;
+            box-shadow: 0 0 25px #00f7ff;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            text-shadow: 0 0 10px #00f7ff;
+        }
+
+        header p {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: #111827;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+            border: 1px solid #00f7ff;
+            box-shadow: 0 0 15px rgba(0,247,255,0.3);
+            transition: 0.3s;
+        }
+
+        section:hover {
+            box-shadow: 0 0 25px rgba(0,247,255,0.8);
+            transform: scale(1.02);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #00f7ff;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111827;
+            border-top: 2px solid #00f7ff;
+            margin-top: 30px;
+        }
+
+        /* ===== PROJECT ACCORDION ===== */
+        details {
+            background: #0f172a;
+            margin: 15px 0;
+            padding: 15px;
+            border: 1px solid #00f7ff;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        details:hover {
+            box-shadow: 0 0 15px #00f7ff;
+        }
+
+        summary {
+            font-weight: bold;
+            font-size: 16px;
+            color: #00f7ff;
+            outline: none;
+        }
+
+        details p {
+            margin-top: 10px;
+            color: #ffffff;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#career">Career</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="mengie.jpg" alt="Mengie Patalinghog">
+    <h1>🤖 Mengie V. Patalinghog</h1>
+    <p>BS Information Technology - 3rd Year</p>
+</header>
+
+<div class="container">
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>👨‍💻 About Me</h2>
+        <p>
+            I am a passionate BSIT student focused on robotics systems,
+            IoT development, and intelligent technology solutions.
+            I enjoy building automated systems that solve real-world problems.
+        </p>
+    </section>
+
+    <!-- CAREER -->
+    <section id="career">
+        <h2>🎯 Career Objective</h2>
+        <p>
+            To become a robotics and software engineer who develops
+            innovative, smart, and automated systems using advanced technologies.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>🛠 Technical Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>C Programming</li>
+            <li>Arduino & IoT Systems</li>
+            <li>Database Management</li>
+            <li>Data Analytics</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>📂 Robotics & System Projects</h2>
+
+        <details>
+            <summary>💳 Program C Banking System</summary>
+            <p>
+                A console-based banking system developed using C programming.
+                Includes account creation, deposit, withdrawal,
+                balance inquiry, and file handling.
+            </p>
+        </details>
+
+        <details>
+            <summary>🍔 Nicey Burger Junction Monitoring System</summary>
+            <p>
+                A business monitoring system designed to manage orders,
+                track daily sales, generate reports, and maintain product inventory.
+            </p>
+        </details>
+
+        <details>
+            <summary>🚗 Arduino Parking Lot System</summary>
+            <p>
+                An IoT-based parking detection system using ultrasonic sensors
+                and Arduino with real-time slot monitoring display.
+            </p>
+        </details>
+
+        <details>
+            <summary>📊 Data Analytics Project</summary>
+            <p>
+                A data processing and visualization project extracting meaningful
+                insights using analytical tools and statistical techniques.
+            </p>
+        </details>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>📞 Contact Interface</h2>
+        <p>Email: patalinghogmengie@gmail.com</p>
+        <p>Facebook: Mengie Villaceran Patalinghog</p>
+        <p>Phone: 09503853280</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Mengie Robotics Portfolio</p>
+</footer>
+
+</body>
+</html>
